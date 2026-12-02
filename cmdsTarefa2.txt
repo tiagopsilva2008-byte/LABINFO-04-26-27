@@ -1,0 +1,12 @@
+    1  printf "Tiago Pombo da Silva\n140666\n" > identificacao.txt
+    2  cat identificacao.txt
+    3  git add identificacao.txt
+    4  git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+    5  git push
+    6  mkdir js css
+    7  cd js
+    8  echo "//ficheiro de script" > script.js
+    9  touch ../css/style.css
+   10  cd ..
+   11  ls -R
+   12  history > cmdsTarefa2.txt

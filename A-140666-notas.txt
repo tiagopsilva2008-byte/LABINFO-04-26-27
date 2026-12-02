@@ -1,0 +1,9 @@
+NOME: Tiago Pombo da Silva
+NMEC: 140666
+TAREFA 1
+
+printf "Tiago Pombo da Silva\n140666\n" > identificacao.txt
+cat identificacao.txt
+git add identificacao.txt
+git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+git push
